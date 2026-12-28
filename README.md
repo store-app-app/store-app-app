@@ -4,8 +4,9 @@
 
 **从注册、KYC 到第一笔交易，一页走完。每日自动更新。**
 
-[📘 新手入门指南](https://github.com/store-app-app/crypto-beginners-guide) ·
-[🌐 English](https://github.com/store-app-app/crypto-beginners-guide/blob/main/README.en.md)
+📈 [币圈 & Web3 每日飙升榜 Top 50](https://github.com/store-app-app/crypto-daily-rank) —— 每天 08:00 自动更新
+
+📘 [加密货币新手入门](https://github.com/store-app-app/crypto-beginners-guide) —— 注册/KYC/返佣/防骗 · [🌐 English](https://github.com/store-app-app/crypto-beginners-guide/blob/main/README.en.md)
 
 </div>
 
