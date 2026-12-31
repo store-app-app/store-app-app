@@ -9,7 +9,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 
-[📈 主推项目 Featured Project](#-主推项目币圈--web3-每日飙升榜) · [📘 新手指南 Beginners Guide](#-加密货币新手指南) · [🛠️ 技术栈 Tech Stack](#️-技术栈-tech-stack) · [🔭 正在关注 Currently Exploring](#-正在关注-currently-exploring) · [🌐 English](#-hi-im-store-app-app-)
+[📈 主推项目 Featured Project](#-主推项目币圈--web3-每日飙升榜) · [📘 新手指南 Beginners Guide](#-加密货币新手指南) · [🛠️ 技术栈 Tech Stack](#️-技术栈-tech-stack) · [🔭 正在关注 Currently Exploring](#-正在关注-currently-exploring) · [🌐 English](#-hi-im-store-app-app-) · [🧰 工具大全 usdtbi.com](https://www.usdtbi.com/?utm_source=github&utm_medium=profile&utm_campaign=crypto-beginners-guide)
 
 </div>
 
